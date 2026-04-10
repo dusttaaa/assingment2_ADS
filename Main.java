@@ -43,7 +43,7 @@ public class Main {
                 System.out.println("Accounts List: ");
                 int i = 1;
                 for (BankAccount acc : accounts) {
-                    System.out.println(i + ". " + acc.username + " - Balance: " + acc.balance);
+                    System.out.println(i + " " + acc.username + " - Balance: " + acc.balance);
                     i++;
                 }
             }
